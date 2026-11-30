@@ -1,0 +1,6 @@
+*.json
+.env
+.env.*
+tmp_media/
+__pycache__/
+*.pyc
